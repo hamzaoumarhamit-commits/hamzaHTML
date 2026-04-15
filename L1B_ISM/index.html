@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquette fil de fer</title>
+    <style>
+        /* Réinitialisation minimale */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+        }
+
+        /* Conteneur principal */
+        .conteneur {
+            max-width: 720px;
+            width: 100%;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Barre de navigation */
+        .barre-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .cercle {
+            width: 48px;
+            height: 48px;
+            border: 1px solid #000;
+            border-radius: 50%;
+        }
+
+        .groupe-pilules {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .pilule {
+            width: 70px;
+            height: 36px;
+            border: 1px solid #000;
+
+        }
+
+        .ligne-separation {
+            border-top: 1px solid #000;
+            margin: 1rem 0 1.5rem 0;
+        }
+
+        /* Grand rectangle arrondi */
+        .grand-rectangle {
+            width: 100%;
+            height: 150px;
+            border: 1px solid #000;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Petit pilule centré */
+        .centrage-pilule {
+            display: flex;
+            justify-content: center;
+            margin: 1.5rem 0;
+        }
+
+        .petite-pilule {
+            width: 80px;
+            height: 24px;
+            border: 1px solid #000;
+            border-radius: 999px;
+        }
+
+        /* Grilles de rectangles */
+        .grille-2col {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .grille-3col {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .grille-4col {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .rectangle {
+            border: 1px solid #000;
+            border-radius: 8px;
+            height: 100px;
+        }
+
+        .grille-4col .rectangle {
+            height: 70px;
+            /* plus petits pour la ligne unique */
+        }
+
+        /* Groupe de trois cercles */
+        .groupe-cercles {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .petit-cercle {
+            width: 24px;
+            height: 24px;
+            border: 1px solid #000;
+            border-radius: 50%;
+        }
+
+        /* Pilule pleine largeur (bas de page) */
+        .pilule-large {
+            width: 100%;
+            height: 48px;
+            border: 1px solid #000;
+            border-radius: 999px;
+            margin-top: 0.5rem;
+        }
+
+        /* Adaptation pour les petits écrans */
+        @media (max-width: 550px) {
+            .conteneur {
+                padding: 1rem;
+            }
+
+            .pilule {
+                width: 55px;
+                height: 32px;
+            }
+
+            .cercle {
+                width: 42px;
+                height: 42px;
+            }
+
+            .grand-rectangle {
+                height: 120px;
+            }
+
+            .rectangle {
+                height: 85px;
+            }
+
+            .grille-4col .rectangle {
+                height: 60px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="conteneur">
+        <!-- Barre de navigation : cercle à gauche + 4 pilules à droite -->
+        <div class="barre-nav">
+            <div class="cercle"></div>
+            <div class="groupe-pilules">
+                <div class="pilule"></div>
+                <div class="pilule"></div>
+                <div class="pilule"></div>
+                <div class="pilule"></div>
+            </div>
+        </div>
+        <div class="ligne-separation"></div>
+
+        <!-- Grand rectangle n°1 -->
+        <div class="grand-rectangle"></div>
+
+        <!-- Petite pilule centrée -->
+        <div class="centrage-pilule">
+            <div class="petite-pilule"></div>
+        </div>
+
+        <!-- Grille 2×2 : 4 rectangles -->
+        <div class="grille-2col">
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+        </div>
+
+        <!-- Petite pilule centrée -->
+        <div class="centrage-pilule">
+            <div class="petite-pilule"></div>
+        </div>
+
+        <!-- Grille 3×2 : 6 rectangles -->
+        <div class="grille-3col">
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+        </div>
+
+        <!-- Petite pilule centrée -->
+        <div class="centrage-pilule">
+            <div class="petite-pilule"></div>
+        </div>
+
+        <!-- Grille 4×1 : 4 petits rectangles sur une ligne -->
+        <div class="grille-4col">
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+            <div class="rectangle"></div>
+        </div>
+
+        <!-- Grand rectangle n°2 -->
+        <div class="grand-rectangle"></div>
+
+        <!-- Groupe de 3 cercles centrés -->
+        <div class="groupe-cercles">
+            <div class="petit-cercle"></div>
+            <div class="petit-cercle"></div>
+            <div class="petit-cercle"></div>
+        </div>
+
+        <!-- Pilule pleine largeur finale -->
+        <div class="pilule-large"></div>
+    </div>
+</body>
+
+</html>

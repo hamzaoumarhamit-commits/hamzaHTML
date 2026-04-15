@@ -1,0 +1,11 @@
+.navigation {
+    height: 30px;
+}
+
+.gauche {
+    width: 45%;
+    height: 400px;
+    border: 2px darkorchid;
+    box-shadow: 1px -3px 17px 1px chartreuse;
+    border: 0cap;
+}

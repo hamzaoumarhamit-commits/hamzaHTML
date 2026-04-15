@@ -1,0 +1,46 @@
+body {
+    background-color: rgb(220, 225, 229);
+}
+
+/* entete */
+.entete {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* logo et texte */
+.LT {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo {
+    border: 2px solid black;
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    background-color: black;
+}
+
+.LETEXTE {
+    margin: 0px;
+    margin-top: 7px;
+    margin-left: 5px;
+    color: white;
+}
+
+.text1 {}
+
+
+.menu {
+    display: flex;
+    align-items: center;
+}
+
+.lemenu {
+    width: 100px;
+    height: 40px;
+    align-items: center;
+    margin-top: 15px;
+}

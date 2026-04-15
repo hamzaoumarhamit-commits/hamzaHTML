@@ -1,0 +1,313 @@
+body {
+    background-color: rgb(220, 225, 229);
+}
+
+/* entete */
+.entete {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* logo et texte */
+.LT {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo {
+    border: 2px solid black;
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    background-color: black;
+}
+
+.LETEXTE {
+    margin: 0px;
+    margin-top: 7px;
+    margin-left: 5px;
+    color: white;
+}
+
+.text1 {}
+
+
+.menu {
+    display: flex;
+    align-items: center;
+}
+
+.lemenu {
+    width: 100px;
+    height: 40px;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.bt {
+    width: 100px;
+    height: 40px;
+    color: white;
+    background-color: black;
+    border: 2px solid black;
+    border-radius: 12px;
+}
+
+.partie1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.par1 {
+    margin-left: 80px;
+}
+
+.bt1 {
+    width: 150px;
+    height: 35px;
+    color: white;
+    background-color: black;
+    border: 2px solid black;
+    border-radius: 12px;
+}
+
+.bt2 {
+    width: 160px;
+    height: 35px;
+    border: 2px solid black;
+    color: black;
+    background-color: white;
+    margin-left: 25px;
+    border-radius: 12px;
+}
+
+.par2 {
+    margin-right: 80px;
+    border: 2px solid white;
+    padding-bottom: 10px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.bt3 {
+    margin-top: 15px;
+    margin-left: 18px;
+    width: 150px;
+    height: 28px;
+    color: white;
+    background-color: black;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+.im1 {
+    width: 90%;
+    height: 200px;
+    margin: 0px auto;
+    margin-top: 10px;
+    border-radius: 15px;
+}
+
+.img1 {
+    width: 100%;
+    height: 200px;
+    border-radius: 15px;
+}
+
+.text2 {
+    margin-left: 19px;
+}
+
+.rectangle {
+    display: flex;
+    justify-content: space-around;
+}
+
+.rectangle1 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.rec {
+    width: 45%;
+    height: 80px;
+    border: 1px solid black;
+    border-radius: 15px;
+    margin-top: 10px;
+    background-color: rgba(222, 224, 224, 0.847);
+}
+
+.text3 {
+    margin: 0 auto;
+    margin-left: 18px;
+    margin-top: 10px;
+}
+
+.par3 {}
+
+.mt {
+    margin-left: 80px;
+}
+
+.rectangle3 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.rec1 {
+    border: 2px solid white;
+    width: 20%;
+    height: 230px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.im2 {
+    width: 90%;
+    height: 110px;
+    border: 1px solid black;
+    margin: 0 auto;
+    margin-top: 8px;
+    border-radius: 12px;
+}
+
+.bt4 {
+    border: 1px solid grey;
+    width: 70px;
+    height: 25px;
+    margin-top: 5px;
+    margin-left: 15px;
+    border-radius: 15px;
+    background-color: grey;
+}
+
+.mt1 {
+    margin-left: 12px;
+    margin-top: 10px;
+}
+
+.mt2 {
+    margin-left: 12px;
+    padding-top: -100px;
+}
+
+.par4 {
+    margin-top: 100px;
+}
+
+.mt3 {
+    margin-left: 80px;
+    margin-top: 20px;
+}
+
+.rectangle4 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.last {
+    display: flex;
+    justify-content: space-between;
+}
+
+.rec2 {
+    border: 2px solid white;
+    width: 30%;
+    height: 330px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.im3 {
+    background-image: url(./image/bg\ banner.jpg);
+    width: 90%;
+    height: 170px;
+    border: 1px solid black;
+    margin: 0 auto;
+    margin-top: 8px;
+    border-radius: 12px;
+}
+
+.text4 {
+    margin-left: 18px;
+    margin-bottom: 60px;
+}
+
+.bt5 {
+    margin-left: 18px;
+    border: 1px solid grey;
+    width: 90px;
+    height: 35px;
+    color: white;
+    background-color: black;
+    border-radius: 15px;
+    margin-right: 15px;
+    margin-top: 12px;
+}
+
+.im4 {
+    width: 100%;
+    height: 110px;
+    border-radius: 12px;
+
+}
+
+.im5 {
+    background-image: url(./image/fastfood.jpg);
+    width: 90%;
+    height: 170px;
+    border: 1px solid black;
+    margin: 0 auto;
+    margin-top: 8px;
+    border-radius: 12px;
+}
+
+.im6 {
+    background-image: url(./image/Tréscher.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 90%;
+    height: 170px;
+    border: 1px solid black;
+    margin: 0 auto;
+    margin-top: 8px;
+    border-radius: 12px;
+}
+
+.im7 {
+    background-image: url(./image/nouriture.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 90%;
+    height: 170px;
+    border: 1px solid black;
+    margin: 0 auto;
+    margin-top: 8px;
+    border-radius: 12px;
+}
+
+.im8 {
+    background-image: url(./image/restaurant.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 90%;
+    height: 170px;
+    border: 1px solid black;
+    margin: 0 auto;
+    margin-top: 8px;
+    border-radius: 12px;
+}
+
+.im9 {
+    background-image: url(./image/CUISINE1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 90%;
+    height: 170px;
+    border: 1px solid black;
+    margin: 0 auto;
+    margin-top: 8px;
+    border-radius: 12px;
+}
